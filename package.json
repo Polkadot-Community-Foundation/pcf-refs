@@ -32,7 +32,7 @@
     "@polkadot-api/descriptors": "file:.papi/descriptors",
     "@polkadot-api/substrate-bindings": "0.21.2",
     "polkadot-api": "3.2.1",
-    "viem": "2.57.3"
+    "viem": "2.58.10"
   },
   "overrides": {
     "deepmerge-ts": "8.0.2"
